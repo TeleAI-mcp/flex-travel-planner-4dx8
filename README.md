@@ -1,2 +1,3 @@
-# flex-travel-planner-4dx8
-Automated issue comment bot repository
+# Flex Travel Planner 4Dx8
+
+Automated issue comment bot repository.
